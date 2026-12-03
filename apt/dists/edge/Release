@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: edge
+Components: main
+Date: Thu, 03 Dec 2026 07:32:00 +0000
+Description: Emailcipator agent (edge)
+Label: Emailcipator
+Origin: Emailcipator
+Suite: edge
+MD5Sum:
+ 91a5e29084a7b9d84c0a6b4f43900d09             2778 main/binary-amd64/Packages
+ 943f7aa33f33f91d891dc6fd68a1dfc7             1027 main/binary-amd64/Packages.gz
+ 148311713b11cdd37f0763613e995982             2778 main/binary-arm64/Packages
+ d763a853208c97a315e1f6669c2df4b5             1032 main/binary-arm64/Packages.gz
+SHA1:
+ 3c87853e60e54d4ff29e773870f8f84cba8459fb             2778 main/binary-amd64/Packages
+ 66ad8af9daee1a896c69e4d9f565b3af9bde6cb4             1027 main/binary-amd64/Packages.gz
+ 68a084e9fbc10b6fd3188a23de6dfda0615f8ab2             2778 main/binary-arm64/Packages
+ 0fabae7a6f59925291d9ec7244b43441c2d422ed             1032 main/binary-arm64/Packages.gz
+SHA256:
+ 714a51ba20f4852a4d720d5c64daebc8077b966c7befb3317c23c9632d445d7b             2778 main/binary-amd64/Packages
+ d7d1e41c3b4d2ae5aa9e3e9cfdfe3e47cc237f82ab9a70bfa4b7e9409c27aab4             1027 main/binary-amd64/Packages.gz
+ 5fd792cee279b0be74735cac0d0a8b3db5901605cde054fa10d6f82bb09fe3cb             2778 main/binary-arm64/Packages
+ a5528704bb071693eb899de75983673b002517d2f5ed5af00b9e1c76a7a54a75             1032 main/binary-arm64/Packages.gz
+SHA512:
+ 4cb7004d0b2a0feb17a82eae7c1d8dcfcb74f8002cb00a35b482a1628531c63810e4cfffaebbc447dfe8f7254fe014fd75df90fcc129b209a1c656cebeed9bad             2778 main/binary-amd64/Packages
+ 43509b994cf0cc8f3355f2d85956a748ce50295c831b33ec0fe5d2792618be7b20dd7a3036c186a14e22e84842e48091c0d57e8ba0d5f96f62cfcea483416169             1027 main/binary-amd64/Packages.gz
+ ae01e17a205df87a1017272c91226f4c3ad199b58e90f628237571825511740685fbe719087414d80488a41fdf12319bcabec0ef6d7654369f2891910ed97977             2778 main/binary-arm64/Packages
+ b8930faeb5ae3fa27889757915c50c141f12dc931a3cff1dc49b21fcf938ac2e23a776f6773c92590cc7b13bd9a647b87daf73458a2053ba211f8bec0fb551f8             1032 main/binary-arm64/Packages.gz

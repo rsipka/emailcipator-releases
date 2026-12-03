@@ -1,0 +1,63 @@
+Package: emailcipator-agent
+Architecture: amd64
+Version: 0.2.1+12.g4103486
+Priority: optional
+Section: mail
+Maintainer: Emailcipator <noreply@example.net>
+Installed-Size: 9560
+Depends: systemd, adduser
+Recommends: postfix
+Filename: pool/edge/emailcipator-agent_0.2.1.12.g4103486_amd64.deb
+Size: 3152996
+MD5sum: 646cc6a59d6d47d85192bc51ab3277e6
+SHA1: a42194e33da2d10c683e471c2c8902718596db43
+SHA256: 2a68164616c35afd3a3826ad57337dd7ac832c6bc70db2cc442bae46a96142c8
+SHA512: 7833ab40a79c4a87fbf72c93c38087f6364d4ddf4bb816643ad750f3dc478201d9ba7a94ccdb97962cbb59c3deaf85933b6f1337fa61fb4a202482b8a14c876a
+Homepage: https://github.com/rsipka/emailcipator
+Description: Emailcipator agent — mail log shipping over mutual TLS
+ Reads the Postfix, Dovecot and Rspamd units' journal on a mail host, parses the
+ lines into events and ships them to an Emailcipator server. Read-only: never in
+ the mail path. Outbound connections only.
+
+Package: emailcipator-agent
+Architecture: amd64
+Version: 0.2.1+16.g5359198
+Priority: optional
+Section: mail
+Maintainer: Emailcipator <noreply@example.net>
+Installed-Size: 9564
+Depends: systemd, adduser
+Recommends: postfix
+Filename: pool/edge/emailcipator-agent_0.2.1.16.g5359198_amd64.deb
+Size: 3152736
+MD5sum: d2f8273351e202c7db25b6d2d2f6e85e
+SHA1: 8fb112d068930a988834b1b86d369af1bc30dd9b
+SHA256: bebdfa01b59c8c8714375483404d93a84c395f115af3902d42fb6a8f3b42e6f5
+SHA512: dccd45dc59ab954bc23210457baa95a817ae4b6412ae1bc803134d381e168b3199ef19952c8d39afa38b9cd402dd8f1dc8c80343089d6c6a54f65b985621808d
+Homepage: https://github.com/rsipka/emailcipator
+Description: Emailcipator agent — mail log shipping over mutual TLS
+ Reads the Postfix, Dovecot and Rspamd units' journal on a mail host, parses the
+ lines into events and ships them to an Emailcipator server. Read-only: never in
+ the mail path. Outbound connections only.
+
+Package: emailcipator-agent
+Architecture: amd64
+Version: 0.2.1+18.g653cd0a
+Priority: optional
+Section: mail
+Maintainer: Emailcipator <noreply@example.net>
+Installed-Size: 9564
+Depends: systemd, adduser
+Recommends: postfix
+Filename: pool/edge/emailcipator-agent_0.2.1.18.g653cd0a_amd64.deb
+Size: 3152628
+MD5sum: 72a8dd2edcd30d9484868c8e0d4e5989
+SHA1: 32986b198bff6d8a5f7bad7f584113e9eaa76c6c
+SHA256: 76e0a901c0bbd8c1cad9a624653a0ecf16a126d6f68dd15e0e4de49af395c5b9
+SHA512: 019a475485eb60dece96abd7b03f309b53d3f65df773515ae7286a60019949f831b966a3aed14e34995d2d895af158153b4ef81d61cf6491ca936d0e0eee48b2
+Homepage: https://github.com/rsipka/emailcipator
+Description: Emailcipator agent — mail log shipping over mutual TLS
+ Reads the Postfix, Dovecot and Rspamd units' journal on a mail host, parses the
+ lines into events and ships them to an Emailcipator server. Read-only: never in
+ the mail path. Outbound connections only.
+
