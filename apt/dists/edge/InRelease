@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: edge
+Components: main
+Date: Fri, 01 Jan 2027 22:57:47 +0000
+Description: Emailcipator agent (edge)
+Label: Emailcipator
+Origin: Emailcipator
+Suite: edge
+MD5Sum:
+ 56c4e858e0fee647a1e44c3803116b68             2778 main/binary-amd64/Packages
+ b89d8cf0f0f4a9945d5f5ac104d0e3b7             1023 main/binary-amd64/Packages.gz
+ 4599553c34661eebeec0b1fca3492954             2778 main/binary-arm64/Packages
+ b6177a098c0be8e5fb08f5e9574639ad             1031 main/binary-arm64/Packages.gz
+SHA1:
+ 7327c83ee2bf745ff3cefb37059034735723d77f             2778 main/binary-amd64/Packages
+ 129c6a60579f17220d8f5e0951763cbf3dd3f483             1023 main/binary-amd64/Packages.gz
+ 10ebc3d55b653e91e9223d01f26863a9b612bb6c             2778 main/binary-arm64/Packages
+ 82bfc046af125adb7a4b42fe3cbda29898219c78             1031 main/binary-arm64/Packages.gz
+SHA256:
+ e2f8b9ac2a2a6946072f03a2d61bfba3b4496793685a7795b07f287104ac8216             2778 main/binary-amd64/Packages
+ c95ea4ab76b6f9b2850b14ca52da43f797f6ff78843b8c540d681eb8fa203109             1023 main/binary-amd64/Packages.gz
+ 404b481dc5bf72a031b459cc231713a665b98ddfc3f7f9b88965cb12cb30985f             2778 main/binary-arm64/Packages
+ 68b97c1be31a00801e511037e2aaffc671e2d8d65dd2c7a318ec93635cfecc7b             1031 main/binary-arm64/Packages.gz
+SHA512:
+ b3228ba120dab88b16301e9e09f2abb6d4ca55d0d05c73fbd4590f60632a9efdb0991ada3a60247ef541d1eae10baf713ab10ce134f35ed5a75253f1f4a4a4df             2778 main/binary-amd64/Packages
+ 10878f785a96fe7c833f5e7c3949ed331c787f600e56558c25d62f7fdf89eac2e2eb8244bec9ab362986004087178bb7d52682e8282413592ce77caffbeb823d             1023 main/binary-amd64/Packages.gz
+ ba49a4b21ceeae87c6fc78bedb840bfd46d3a11d0cbe6cebc00ec28debe3f16fdd4f4253da9e6b0ad7e47c10d30def965c330f44d7f513a986bde0ee526e5e4d             2778 main/binary-arm64/Packages
+ beb3ae687e0ac8ea23883e14cf2cb3d81cbff3c0e0efb4e3501793b0a762760a81d9a4c691236ad533c0a3dcca65e18e66d74d984af530e01cd263d221938100             1031 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEaq3kfVvo95IGVOVqY10s4etrvC8FAms4L2sACgkQY10s4etr
+vC+/sxAAhRhcqEauXK5m6GJl9g07JRDyFnnzfeNDHgJRtFpDJ3qkalgSa0CFe1Ii
+jAtin73NNbyUHR3NytXP8xho/gAsCzvI6cvT1ka/nwbIOVfwj+ZxVR9diabZU5Ey
+QzTd0KytgwRFwGrBn3S2fWHyZf/J6ztOMgMh17w2VXahMCr10/vugRis6DRSew82
+SffJb0xY78wXgg3pY+qZVYx5rRCepajYBHwlk7HUY1GmT55OxQhmK0+wfUmChNyi
+vU/neyQRl33UHf+jpT5A8W3YmyX50s9liu+g355nh7GQzT4PHzvT8c61Aaz+UU9x
+XafnkpAJ2DIhF6rss7FwlxCwCNazStRwOqTWoCMgyKy00RLSANBlxDDwfSrQXCgR
+dCKbF9m7ovXw7Lkn/eLfrcY3U4UU0J0ZVLGyE8yi6jv296YUMJh2AJ/+I8fswvH9
+feeUVy1HT2GhErXExKVFZFsQrdtEc5w7eEs3imXhTJ4IDuh1e/L64nfSvil5wMwV
+XHFoC+nuzX2jke2sQ8siZYPvDM8XooCsILw+uJaqsXivS1FLHhcNr5vvX/lg0n8X
+IunDGB0tjp26z3ts8U2Uo+VMFpz/OuLanjq2Lce3MaXyShDXO+5ZGumlrqCJ4/I/
+ZTj9ql2hjlWJCljkxm+q0oI8ir9G/UOLSXM+VQdR3KYM6whL5ds=
+=CcIO
+-----END PGP SIGNATURE-----
